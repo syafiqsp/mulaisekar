@@ -1,4 +1,16 @@
 {
   "catatan": "Tambah satu objek per lowongan yang sudah lolos SOP verifikasi. Tanggal ditulis TAHUN-BULAN-TANGGAL. Lowongan yang lewat tenggat otomatis tersembunyi.",
-  "lowongan": []
+  "lowongan": [
+    {
+      "id": "MAG-001",
+      "kategori": "Magang",
+      "posisi": "Y. Eva Tan Conservation Reporting Fellowship 2027 (program bahasa Inggris)",
+      "instansi": "Mongabay",
+      "lokasi": "Remote",
+      "tenggat": "2027-02-05",
+      "link_resmi": "https://mongabay.org/opportunity/the-y-eva-tan-conservation-reporting-fellowship/",
+      "sumber": "Situs resmi Mongabay",
+      "diverifikasi": "2026-12-12"
+    }
+  ]
 }
