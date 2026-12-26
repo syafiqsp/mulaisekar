@@ -1,5 +1,5 @@
 {
-  "catatan": "Tambah satu objek per lowongan yang sudah lolos SOP verifikasi. Tanggal ditulis TAHUN-BULAN-TANGGAL. Lowongan yang lewat tenggat otomatis tersembunyi.",
+  "catatan": "Tambah satu objek per lowongan yang sudah lolos SOP verifikasi. Tanggal ditulis TAHUN-BULAN-TANGGAL. Lowongan yang lewat tenggat otomatis tersembunyi. Tanpa tenggat: isi tayang, lowongan tersembunyi 1 bulan setelahnya.",
   "lowongan": [
     {
       "id": "MAG-001",
@@ -54,6 +54,86 @@
       "tenggat": "2027-01-10",
       "link_resmi": "https://link.pom.go.id/urls/SKB-Sci-Connect",
       "sumber": "Formulir dan leaflet resmi BPOM",
+      "diverifikasi": "2026-12-26"
+    },
+    {
+      "id": "NGO-003",
+      "kategori": "NGO",
+      "posisi": "Community Development Officer",
+      "instansi": "Yayasan WWF Indonesia",
+      "lokasi": "Kabupaten Tambrauw, Papua",
+      "tenggat": "2026-12-30",
+      "link_resmi": "https://www.linkedin.com/jobs/view/4502992155/",
+      "sumber": "akun LinkedIn resmi WWF Indonesia",
+      "diverifikasi": "2026-12-26",
+      "label_tombol": "Daftar di LinkedIn WWF Indonesia"
+    },
+    {
+      "id": "AGR-003",
+      "kategori": "Agro",
+      "posisi": "PPL Broiler (Petugas Penyuluh Lapangan)",
+      "instansi": "JAPFA, PT Ciomas Adisatwa",
+      "lokasi": "Sidrap, Sulawesi Selatan",
+      "tenggat": "2027-01-15",
+      "link_resmi": "https://japfa.wd102.myworkdayjobs.com/External/job/Sulawesi-Selatan/PPL-BROILER-SIDRAP-CPD_JR6284",
+      "sumber": "portal karier resmi JAPFA (JR6284)",
+      "diverifikasi": "2026-12-26"
+    },
+    {
+      "id": "HYT-003",
+      "kategori": "Hayati",
+      "posisi": "Tobacco Trainee",
+      "instansi": "PT Djarum",
+      "lokasi": "Kudus, Jawa Tengah",
+      "tenggat": "",
+      "link_resmi": "https://career.djarum.com/jobs/176/show",
+      "sumber": "situs karier resmi Djarum",
+      "diverifikasi": "2026-12-26",
+      "tayang": "2026-12-31"
+    },
+    {
+      "id": "HYT-002",
+      "kategori": "Hayati",
+      "posisi": "Fresh Water Fish Technician ARC",
+      "instansi": "JAPFA, PT Suri Tani Pemuka",
+      "lokasi": "Jawa Timur",
+      "tenggat": "2027-02-28",
+      "link_resmi": "https://japfa.wd102.myworkdayjobs.com/External/job/Jawa-Timur/FRESH-WATER-FISH-TECHNICIAN-ARC_JR5849",
+      "sumber": "portal karier resmi JAPFA (JR5849, JR5845)",
+      "diverifikasi": "2026-12-26"
+    },
+    {
+      "id": "HYT-002",
+      "kategori": "Hayati",
+      "posisi": "Pangasius Production Technician (ikan patin)",
+      "instansi": "JAPFA, PT Suri Tani Pemuka",
+      "lokasi": "Jawa Timur",
+      "tenggat": "2027-02-28",
+      "link_resmi": "https://japfa.wd102.myworkdayjobs.com/External/job/Jawa-Timur/PANGASIUS-PRODUCTION-TECHNICIAN_JR5845",
+      "sumber": "portal karier resmi JAPFA (JR5849, JR5845)",
+      "diverifikasi": "2026-12-26"
+    },
+    {
+      "id": "AGR-004",
+      "kategori": "Agro",
+      "posisi": "Tobacco Field",
+      "instansi": "PT Djarum",
+      "lokasi": "Lombok, NTB",
+      "tenggat": "",
+      "link_resmi": "https://career.djarum.com/jobs/178/show",
+      "sumber": "situs karier resmi Djarum",
+      "diverifikasi": "2026-12-26",
+      "tayang": "2027-01-02"
+    },
+    {
+      "id": "AGR-005",
+      "kategori": "Agro",
+      "posisi": "Coffee Agronomist",
+      "instansi": "Nestlé Indonesia",
+      "lokasi": "Panjang, Bandar Lampung",
+      "tenggat": "2027-03-31",
+      "link_resmi": "https://jobdetails.nestle.com/job/Panjang-Bandar-Lampung-Coffee-Agronomist%2C-Panjang-Factory/1468009133/",
+      "sumber": "situs karier resmi Nestlé",
       "diverifikasi": "2026-12-26"
     }
   ]

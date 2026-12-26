@@ -239,6 +239,9 @@ footer p{margin:0}
   const tanggal = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
   const tgl = s => s ? tanggal(s).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : 'Cek situs resmi';
   const hariIni = new Date(); hariIni.setHours(0, 0, 0, 0);
+  // tanpa tenggat: tampil 1 bulan sejak tanggal tayang, lalu hilang sendiri
+  const sebulan = s => { const d = tanggal(s), h = d.getDate(); d.setMonth(d.getMonth() + 1); if (d.getDate() !== h) d.setDate(0); return d; };
+  const masihTampil = l => l.tenggat ? tanggal(l.tenggat) >= hariIni : (l.tayang || l.diverifikasi) ? sebulan(l.tayang || l.diverifikasi) >= hariIni : true;
   const aman = u => /^https:\/\//.test(u || '') ? u : '';
   const box = document.getElementById('daftar');
   const filterBox = document.getElementById('filter');
@@ -266,8 +269,8 @@ footer p{margin:0}
       </div>
       <h3>${esc(l.posisi)}</h3>
       <p class="org">${esc(l.instansi)}</p>
-      <dl class="meta"><dt>Tenggat</dt><dd class="tgl">${esc(tgl(l.tenggat))}</dd><dt>Lokasi</dt><dd>${esc(l.lokasi || 'Cek situs resmi')}</dd></dl>
-      ${aman(l.link_resmi) ? `<a class="daftar" href="${esc(l.link_resmi)}" rel="noopener" target="_blank">Daftar di situs resmi<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>` : ''}
+      <dl class="meta"><dt>Tenggat</dt><dd class="tgl">${esc(l.tenggat ? tgl(l.tenggat) : 'Info Lengkap di Laman Resmi')}</dd><dt>Lokasi</dt><dd>${esc(l.lokasi || 'Cek situs resmi')}</dd></dl>
+      ${aman(l.link_resmi) ? `<a class="daftar" href="${esc(l.link_resmi)}" rel="noopener" target="_blank">${esc(l.label_tombol || 'Daftar di situs resmi')}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>` : ''}
       <p class="sumber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Sumber: ${esc(l.sumber || 'Cek situs resmi')} · Diverifikasi ${esc(tgl(l.diverifikasi))}</p>
     </article>`;
   };
@@ -281,7 +284,7 @@ footer p{margin:0}
   };
 
   fetch('lowongan.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
-    semua = (data.lowongan || []).filter(l => !l.tenggat || tanggal(l.tenggat) >= hariIni)
+    semua = (data.lowongan || []).filter(masihTampil)
       .sort((a, b) => (a.tenggat || '9999').localeCompare(b.tenggat || '9999'));
     if (!semua.length) { box.innerHTML = '<p class="kosong kartu">Belum ada lowongan aktif. Pantau Instagram @mulaisekar.id untuk info terbaru.</p>'; return; }
     const j = document.getElementById('jumlah'); j.textContent = semua.length; j.hidden = false;

@@ -19,7 +19,9 @@ Edit `lowongan.json` langsung di GitHub (ikon pensil), tambahkan satu objek per 
 ```
 
 - `kategori`: Agro, Hayati, NGO, atau Magang
-- `tenggat` kosongkan ("") bila tidak disebut; lowongan yang lewat tenggat otomatis tidak tampil
+- `tenggat`: lowongan yang lewat tenggat otomatis tidak tampil. Bila tanggalnya tidak jelas, kosongkan ("") dan isi `tayang`
+- `tayang`: tanggal postingan tayang. Dipakai bila `tenggat` kosong: halaman menulis "Info Lengkap di Laman Resmi" dan lowongan hilang sendiri setelah 1 bulan
+- `label_tombol` (opsional): teks tombol bila bukan "Daftar di situs resmi"
 - `link_resmi` harus diawali https://
 
 Simpan dengan "Commit changes". Halaman diperbarui dalam 1–2 menit.
