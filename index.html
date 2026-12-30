@@ -141,6 +141,25 @@ footer .bagikan:hover{border-color:var(--daun)}
 footer .bagikan svg{width:16px;height:16px}
 footer p{margin:0}
 
+/* jasa freelance pengelola */
+.tombol a.jasa .ik{background:var(--koral-muda);border-color:#F6D5CB}
+.jasa-list{display:grid;gap:14px}
+.jasa-k{overflow:hidden}
+.jasa-k video{display:block;width:100%;aspect-ratio:9/16;max-height:520px;object-fit:cover;background:#0F4C3A}
+.jasa-k .isi{padding:16px 18px 18px}
+.jasa-k h3{margin:0 0 4px;font:800 18px/1.25 'Plus Jakarta Sans',sans-serif}
+.jasa-k .ds{margin:0;color:var(--abu);font-size:14.5px}
+.jasa-k .harga{display:inline-block;margin:10px 0 14px;padding:5px 10px;border-radius:999px;background:#E3F1E7;color:var(--hijau);font:700 13px/1 'Plus Jakarta Sans',sans-serif}
+.jasa-k .aksi{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.jasa-k .aksi a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 10px;border-radius:14px;text-decoration:none;text-align:center;font:700 14px/1.2 'Plus Jakarta Sans',sans-serif;transition:transform .2s var(--mudah),background .2s}
+.jasa-k .aksi a:active{transform:scale(.98)}
+.jasa-k .aksi .fw{background:var(--hijau);color:#fff}
+.jasa-k .aksi .fw:hover{background:var(--hijau-2)}
+.jasa-k .aksi .wa{background:#25D366;color:#073b1d}
+.jasa-k .aksi .wa:hover{background:#1fbd5a}
+.jasa-note{margin:12px 2px 0;font-size:13px;color:var(--abu)}
+@media (min-width:640px){.jasa-k{display:grid;grid-template-columns:200px 1fr}.jasa-k video{max-height:none;height:100%}.jasa-k .isi{align-self:center}}
+
 /* animasi masuk */
 .muncul{opacity:0;transform:translateY(16px)}
 .muncul.tampil{opacity:1;transform:none;transition:opacity .6s var(--mudah),transform .6s var(--mudah);transition-delay:var(--tunda,0s)}
@@ -194,6 +213,7 @@ footer p{margin:0}
   <nav class="tombol" aria-label="Tautan SeKar">
     <a class="utama muncul" href="#lowongan"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v11H4zM9 8V5.5h6V8M4 13h16"/></svg></span><span class="teks">Lowongan aktif<span class="jumlah" id="jumlah" hidden></span><span class="sub">Daftar yang sudah dicek, lengkap dengan link resmi</span></span><svg class="panah" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
     <a class="wa muncul" style="--tunda:.06s" href="https://s.id/whatsapp-s"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="#1F7A43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></span><span class="teks">Kirim info lowongan<span class="sub">Lewat WhatsApp, sertakan link resminya</span></span><svg class="panah" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="jasa muncul" style="--tunda:.09s" href="#jasa"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="#9A3412" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v11H4zM9 8V5.5h6V8"/><path d="M12 12v3M10.5 13.5h3"/></svg></span><span class="teks">Jasa CV ATS, data, dan website<span class="sub">Dari pengelola SeKar, konsultasi gratis</span></span><svg class="panah" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
     <a class="muncul" style="--tunda:.12s" href="#cek"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="#0F4C3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="teks">Cara cek lowongan asli<span class="sub">5 langkah sebelum melamar</span></span><svg class="panah" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
     <a class="muncul" style="--tunda:.18s" href="https://ig.me/m/mulaisekar.id"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="#0F4C3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5"/></svg></span><span class="teks">Kolaborasi kampus dan komunitas<span class="sub">Himpunan, BEM, pusat karier, NGO</span></span><svg class="panah" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <a class="muncul" style="--tunda:.24s" href="https://www.instagram.com/mulaisekar.id/"><span class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="#0F4C3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r=".6" fill="#0F4C3A"/></svg></span><span class="teks">Instagram @mulaisekar.id<span class="sub">#MulaiSekar</span></span><svg class="panah" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -205,6 +225,40 @@ footer p{margin:0}
   </div>
   <div class="filter" id="filter" role="group" aria-label="Saring kategori" hidden></div>
   <div id="daftar" aria-live="polite"><div class="kerangka"></div><div class="kerangka"></div></div>
+
+  <div class="judul muncul">
+    <div><span class="eyebrow">Jasa freelance pengelola SeKar</span><h2 id="jasa">Butuh CV, data, atau website?</h2></div>
+  </div>
+  <div class="jasa-list">
+    <article class="kartu jasa-k muncul" style="--tunda:0.00s">
+      <video src="video/reels-jasa-cv-ats.mp4" poster="video/reels-jasa-cv-ats.jpg" controls muted playsinline preload="none" aria-label="Video iklan jasa CV ATS"></video>
+      <div class="isi">
+        <h3>CV ATS, Portofolio &amp; Website Portofolio</h3>
+        <p class="ds">CV yang lolos sistem ATS, ditulis ulang agar pencapaianmu menonjol. Bisa ditambah portofolio PDF atau website portofolio.</p>
+        <span class="harga">Mulai Rp50 rb · 2 hari</span>
+        <div class="aksi"><a class="fw" href="https://fastwork.id/user/ftsyafiq/portfolio-resume-53371490" rel="noopener" target="_blank">Pesan di Fastwork</a><a class="wa" href="https://wa.me/6285781802382?text=Halo%20Syafiq%2C%20saya%20lihat%20jasa%20CV%20ATS%20di%20SeKar.%20Saya%20ingin%20konsultasi%20dulu." rel="noopener" target="_blank">Tanya via WhatsApp</a></div>
+      </div>
+    </article>
+    <article class="kartu jasa-k muncul" style="--tunda:0.06s">
+      <video src="video/reels-jasa-data-entry.mp4" poster="video/reels-jasa-data-entry.jpg" controls muted playsinline preload="none" aria-label="Video iklan jasa Data Entry"></video>
+      <div class="isi">
+        <h3>Data Entry &amp; Rekap di Excel / Google Sheets</h3>
+        <p class="ds">Data di kertas, chat, atau file berantakan dirapikan jadi spreadsheet dengan rekap otomatis, form input, dan dashboard.</p>
+        <span class="harga">Mulai Rp50 rb · 2 hari</span>
+        <div class="aksi"><a class="fw" href="https://fastwork.id/user/ftsyafiq/data-entry-61824820" rel="noopener" target="_blank">Pesan di Fastwork</a><a class="wa" href="https://wa.me/6285781802382?text=Halo%20Syafiq%2C%20saya%20lihat%20jasa%20Data%20Entry%20di%20SeKar.%20Saya%20ingin%20konsultasi%20dulu." rel="noopener" target="_blank">Tanya via WhatsApp</a></div>
+      </div>
+    </article>
+    <article class="kartu jasa-k muncul" style="--tunda:0.12s">
+      <video src="video/reels-jasa-website-bisnis.mp4" poster="video/reels-jasa-website-bisnis.jpg" controls muted playsinline preload="none" aria-label="Video iklan jasa Website Bisnis"></video>
+      <div class="isi">
+        <h3>Website Bisnis &amp; Company Profile</h3>
+        <p class="ds">Website usaha yang rapi di HP dan laptop: profil, layanan, kontak, tombol WhatsApp, dan peta lokasi. Domain dan hosting bisa sekalian.</p>
+        <span class="harga">Mulai Rp500 rb · 3 hari</span>
+        <div class="aksi"><a class="fw" href="https://fastwork.id/user/ftsyafiq/web-development-89771787" rel="noopener" target="_blank">Pesan di Fastwork</a><a class="wa" href="https://wa.me/6285781802382?text=Halo%20Syafiq%2C%20saya%20lihat%20jasa%20Website%20Bisnis%20di%20SeKar.%20Saya%20ingin%20konsultasi%20dulu." rel="noopener" target="_blank">Tanya via WhatsApp</a></div>
+      </div>
+    </article>
+  </div>
+  <p class="jasa-note muncul">Jasa berbayar ini dikerjakan Fatahillah Syafiq, pengelola SeKar, dan terpisah dari info loker yang tetap gratis. Konsultasi gratis lewat chat Fastwork atau WhatsApp. Bila memesan lewat Fastwork, pembayaran ditahan Fastwork sampai hasilnya kamu setujui.</p>
 
   <div class="judul muncul">
     <div><span class="eyebrow">Hindari penipuan</span><h2 id="cek">Cara cek lowongan asli</h2></div>
